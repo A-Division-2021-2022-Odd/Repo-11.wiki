@@ -8,7 +8,8 @@ Block diagram
 
 
 
-
+1.internet, YouTube,book.
+2.the existing problem
 
 
 |sl.no|components or part used|
