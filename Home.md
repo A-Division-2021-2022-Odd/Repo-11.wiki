@@ -1,1 +1,3 @@
 # Sorting bot  
+
+Color based object sorting has a wide usage in fruit sorting as well as candy sorting industries.This system puts forward a mechanism to detect color and sort items through image progressing. Once identified a mechanism is used to sort the candies into particular bins baskets. We here demonstrate this mechanism using a camera with electronic circuitry along with sorting mechanism using 3 bins . The system uses raspberry pi connected to a controller circuit to achieve this task. The controller circuit 
