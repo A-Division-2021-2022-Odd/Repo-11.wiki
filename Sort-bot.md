@@ -8,11 +8,11 @@ Block diagram
 
 
 
-1.internet, YouTube,book.
-2.the existing solution to the problem is there are difficult to arrange in colour .
-3.*nevonproject.com
-  *YouTube
-  *Google
+* 1.internet, YouTube,book.
+* 2.the existing solution to the problem is there are difficult to arrange in colour .
+* 3.*nevonproject.com
+*   *YouTube
+*   *Google
 4.
 
 
@@ -25,10 +25,10 @@ Block diagram
 |5|resistor|
 |6|capacitors|
 |7|transistors|
-
-
-
-
+5.
+6.
+7.
+8.
 
 
 
