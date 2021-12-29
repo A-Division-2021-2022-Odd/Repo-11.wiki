@@ -13,4 +13,8 @@
 *  forum.arduino.cc
 *  YouTube
 *  Nevonproject.com
-4.
+
+4.*What all components & sub-components do you feel are needed for your project? List out each  component with details you have found out.
+|Sl.no|components name|
+|-----|---------------|
+|
