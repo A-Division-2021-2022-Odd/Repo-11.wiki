@@ -17,4 +17,12 @@
 4.*What all components & sub-components do you feel are needed for your project? List out each  component with details you have found out.
 |Sl.no|components name|
 |-----|---------------|
-|
+|1|Atmega Microcontroller |
+|2|ESP8266 Wifi Module HC-SR04 |
+Ultrasonic LCD Display Buzzer
+ Crystal Oscillator
+ Resistors 
+Capacitors
+ Transistors 
+Cables and Connectors 
+Diodes PCB and Breadboards LED Transformer/Adapter Push Buttons Switch IC IC Sockets
