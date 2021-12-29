@@ -31,3 +31,5 @@ Diagram
   |10|Diodes PCB and Breadboard LED| 
   |11| Transformer/Adapter Push Button| 
   |12| Switch IC IC Sockets|
+4.What direct solutions are available for the need statements given for you? 
+Sorting machine will be less time and energy consumption
