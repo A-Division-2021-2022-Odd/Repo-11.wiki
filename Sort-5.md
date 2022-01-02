@@ -1,3 +1,4 @@
  # Automatic Bead Ball Bearing Sorting Machine
 
 ### Need statement
+Sorting machine is an advanced machine used for sorting large amounts of items in relatively complex builds. Sorting machines are often used during a wide selection of jobs and real-world processes. Different sorting machines tackle different types of sorting tasks. This assembly consists of 4 DC Motors attached to 4 different perforated sheets each having different size of the hole according to the ball to sort at the topmost of the sheet with the large hole mounted. Sheet is attached to motor such that when the motor starts rotating the plates vibrates which will cause object to slide on the sheet. The object with the small size gets passed through the holes at the bottom of the sheet with the small hole attached at the top of the sheet. The larger object gets sorted, the whole assembly is mounted on springs at the bottom of the object two vibro motors are attached.
