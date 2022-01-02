@@ -1,7 +1,7 @@
 # PLC Based Product Sorting Machine
 
 ### Need statement:
-
+When they is two types size it is difficult to sort.find the machine to sort the objects.
 
 
 ### Problem defination
@@ -27,4 +27,5 @@ Diagram
   |11| Joints & Fixtures |
   |12| Couplings Screws & Bolts |
  |13|  PLC Programming Ladder Logic|
+
 
