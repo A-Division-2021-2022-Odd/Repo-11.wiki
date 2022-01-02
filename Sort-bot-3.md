@@ -12,3 +12,19 @@ Sorting bot
 
 ![](https://nevonprojects.com/wp-content/uploads/2018/08/PLC-Based-Height-wise-Product-Sorting-Machine.jpg)
 Diagram
+
+|Sl.no|components|
+|-----|----------|
+|1|Conveyor Belt |
+|2|DC Motor |
+|3|Pneumatic Actuator |
+|4| Pneumatic Pipes |
+ |5|  Pneumatic Fittings |
+ |6| Pneumatic Valves |
+ |7|  AB PLC Color|
+ |8|  Sensor Brackets & Mounts| 
+ |9 | Supporting Frame |
+  |11| Joints & Fixtures |
+  |12| Couplings Screws & Bolts |
+ |13|  PLC Programming Ladder Logic|
+
