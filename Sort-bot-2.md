@@ -11,3 +11,10 @@ Sorting bot
 
 ![](https://nevonprojects.com/wp-content/uploads/2017/11/IOT-Color-Based-Object-Sorting-Machine-Block.png)
 Diagram
+
+### Components
+|Sl.no|component|
+|-----|---------|
+|1|Raspberry Pi 3|
+|2|Camera|
+| Servo Motor LCD Display Resistors Capacitors Transistors Cables and Connectors Diodes PCB and Breadboards LED Transformer/Adapter Push Buttons Switch IC IC Sockets Connector Shaft Bed Frame Tubes Screws & Joints Supporting Frame
