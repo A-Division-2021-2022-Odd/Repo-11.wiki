@@ -1,7 +1,7 @@
  
 |Activity 1  |                              |                     |
 |------------|------------------------------|---------------------|
-|Team 5 |Functions from user perspective   |Functions from designer#  |
+|Team 11 |Functions from user perspective   |Functions from designer#  |
 |   1   | Hold the beads                    |Decide the timing of dispensed |
 |   2   |  Beep after process completion    |Decide the sensor for the time |
 |   3   | Move the beads to the container   |Sensor should sense the obstacle |
