@@ -24,4 +24,6 @@
 |2 | Processcompletion indicator| LCD screendisp |  Buzzer | LED indicator  | Speaker |
 |   |                            |![](https://raw.githubusercontent.com/OnionIoT/Onion-Docs/master/Omega2/Kit-Guides/img/lcd-screen.jpg)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdXCb_Ntf4F_vNRpPgW3N6FraWV46balSpqntxwDIMZKr_Ox5_LeHcQv_PkKy6CkhYkqg&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8yKaAGALO7WyyiX1HYAvddKuDkBoYjUpT9L2n-HvueBT_l5Of1XyDH4pdeoiQ81hjQAQ&usqp=CAU)|![](https://4.imimg.com/data4/KJ/NW/MY-11253596/pioneer-speakers-500x500.jpg)|
 |3 | Userinput |  Fingerprintsenso |Keypad | Icdtouchscreen | 
-|   |           |
+|   |           |![](https://www.elecrow.com/pub/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/1/3/13995476580_1.jpg)|![](https://m.media-amazon.com/images/I/51ajl-PF9JL._SL1000_.jpg)|![](https://www.gmelectronic.com/data/product/1024_1024/pctdetail.773-043.1.jpg)|
+|4  |  Numericalcontrol  | Seromotor |   Steppermotor  |Dc motor | 
+|    |                   | ![](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/ECMA-E21320SS-2.png)|![](https://5.imimg.com/data5/AB/QR/MY-4623622/nema23-3phase-stepper-motor-500x500.jpg)| ![](https://in.element14.com/productimages/standard/en_GB/2457411-40.jpg)|
