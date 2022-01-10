@@ -49,7 +49,7 @@ The cost of machine should be Rs2000 . The machine weight should be less than 2K
 
 
 Identify Functions : 
-Prepare a list of design constraints: 
+Prepare a list of design functions : 
 | Sl.no | Functions |
 |------|-----------|
 |  1  | Hold the beads |
