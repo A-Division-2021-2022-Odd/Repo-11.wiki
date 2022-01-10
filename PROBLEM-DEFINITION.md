@@ -1,7 +1,7 @@
 | Sl.no |Questions | Answers |Objective |Function |Constraint |
 |-------|----------|---------|----------|---------|-----------|
 | 1 |Machine should be automatic or semi-automatic ? |It should be semi-automatic| Objective|
-| 2 |Which type of machine is required ?| Automatic sorting machine| Objective|
+| 2 |Which type of machine is required?| Automatic sorting machine| Objective|
 | 3 |On what bases machine should sort the things ?| Based on color | Objective |
 | 4 | Is machine need to sort all the colors? |No | Objective |
 | 5 |How many colors machine should sort ? | Four colors |   |   | Constraint |
@@ -49,6 +49,7 @@ The cost of machine should be Rs2000 . The machine weight should be less than 2K
 
 
 Identify Functions : 
+Prepare a list of design constraints: 
 | Sl.no | Functions |
 |------|-----------|
 |  1  | Hold the beads |
