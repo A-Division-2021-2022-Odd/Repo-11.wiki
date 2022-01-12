@@ -66,8 +66,9 @@ Prepare a list of design functions :
 PROBLEM DEFINITION FOR FUNCTION : 
 The sensor used in machines are able to sense  the beads. Machine should beep after completion of the process. Then beads should move to the sorter, slide and then beads should move to its respective container.
 
+PROBLEM DEFINITION:
 
-
+Design a semi automatic sorting machine, which should be able to sort the beads based on its color and machine should be able to sort four colors .The machine should be user friendly. The cost of machine should be Rs 2000.The machine weight should be less than 2kg .The machine should be able to sort one bead at a time, the size of the bead be 12mm. Machine should have a container to hold all the beads. Machine should able to sort 4 colors respective containers. The sensor used in machine are able to sense the beads. Machine should beep after completion of the process. Then beads should move to the sorter , slide and then beads should move to it's respective container.
 
 
 
