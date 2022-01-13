@@ -27,3 +27,4 @@
 |   |           |![](https://www.elecrow.com/pub/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/1/3/13995476580_1.jpg)|![](https://m.media-amazon.com/images/I/51ajl-PF9JL._SL1000_.jpg)|![](https://www.gmelectronic.com/data/product/1024_1024/pctdetail.773-043.1.jpg)|
 |4  |  Numerical control  | Seromotor |   Steppermotor  |Dc motor | 
 |    |                   | ![](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/ECMA-E21320SS-2.png)|![](https://5.imimg.com/data5/AB/QR/MY-4623622/nema23-3phase-stepper-motor-500x500.jpg)| ![](https://www.switchelectronics.co.uk/media/catalog/product/cache/6a7c936596f0203147e2e413c59d2826/t/u/tumbnail_60b133fd-7d1e-46bb-8d32-0739d8dc32c2.jpg)
+|5| NEMA 17 MOTOR|used to sense color|https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg|
