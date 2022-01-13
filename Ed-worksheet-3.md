@@ -12,9 +12,9 @@
 
 |Design objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|--------|-----------|----------|----------|---------|
-|Safety |  8     |  +     |   -    |   +    |   +   |
-|Ease of use  |  9  |   -   |+    |  -      |+      |
-|Portability |  8    |-      |  ++    |   -    |    ++    |
+|Safety |  8     |  +     |   --   |   +    |   +   |
+|Ease of use  |  9  |   -   |+    |  --      |+      |
+|Portability |  8    |-      |  ++    |   --    |    ++    |
 |Use of standard parts |7    |+     |  --    |   +     |  ++   |
 |Cost | 8  |    -    |  -     |   --     |+     |
 |Score (+) |         |       15    |    23     |   15   |    56  |
