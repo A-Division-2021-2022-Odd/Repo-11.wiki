@@ -31,4 +31,9 @@
 |   |           |![](https://www.elecrow.com/pub/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/1/3/13995476580_1.jpg)|![](https://m.media-amazon.com/images/I/51ajl-PF9JL._SL1000_.jpg)|![](https://www.gmelectronic.com/data/product/1024_1024/pctdetail.773-043.1.jpg)|
 |4  |  Numerical control  | Seromotor |   Steppermotor  |Dc motor | 
 |    |                   | ![](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/ECMA-E21320SS-2.png)|![](https://5.imimg.com/data5/AB/QR/MY-4623622/nema23-3phase-stepper-motor-500x500.jpg)| ![](https://www.switchelectronics.co.uk/media/catalog/product/cache/6a7c936596f0203147e2e413c59d2826/t/u/tumbnail_60b133fd-7d1e-46bb-8d32-0739d8dc32c2.jpg)
-|5| NEMA 17 MOTOR|used to sense color|https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg|
+|5|COLOUR SENSOR| NEMA 17 MOTOR|LEGO EV3 COLOUR SENSOR|TCS 3200|
+|    |                | ![](https://robu.in/wp-content/uploads/2016/05/NEMA17-4.2-kg-cm-Stepper-Motor.jpg)|![](https://www.gugglu.com/wp-content/uploads/2018/05/45506_prod_colorsensor_color.jpg)|![](https://www.dnatechindia.com/image/cache/catalog/tcs3200_b-500x500.jpg)|
+|6| CAMERA|OV7670|0V2640 MEGAPIXEL|
+|  |      |![](https://robu.in/wp-content/uploads/2016/05/OV7670-640x480-VGA-CMOS-Camera-1.jpg)|![](https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/o/v/ov2640-camera-board_l_1_5.jpg)|
+|7|CARDBOARD|PLYWOOD|cardboard box|cardboardbox|
+| |          |![](https://5.imimg.com/data5/MQ/XG/MY-2756971/mr-grade-plywood-18mm-500x500.jpg)|![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Box.agr.jpg/1200px-Box.agr.jpg)|![](https://banner2.cleanpng.com/20190715/ews/kisspng-cardboard-box-corrugated-fiberboard-corrugated-box-box-png-free-background-5d2d16006ec671.1496542515632358404537.jpg)|
