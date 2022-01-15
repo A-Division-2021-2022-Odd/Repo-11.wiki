@@ -11,7 +11,12 @@
 |   7   | Slide the beads                   |                                |
 |   8   | Indicate after each bead sorted   |                                 |
 
-![Flowchart.](https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/Screenshot%20(1).png)
+
+
+
+
+
+
 
 
  # 
