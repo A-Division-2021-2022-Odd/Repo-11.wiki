@@ -1,4 +1,4 @@
-## 1 Questioins
+## 1 Questions
 | Sl.no |Questions | Answers |Objective |Function |Constraint |
 |-------|----------|---------|----------|---------|-----------|
 | 1 |Machine should be automatic or semi-automatic ? |It should be semi-automatic| Objective|
