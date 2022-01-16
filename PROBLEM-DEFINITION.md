@@ -1,3 +1,4 @@
+## 1 Questioins
 | Sl.no |Questions | Answers |Objective |Function |Constraint |
 |-------|----------|---------|----------|---------|-----------|
 | 1 |Machine should be automatic or semi-automatic ? |It should be semi-automatic| Objective|
@@ -20,8 +21,8 @@
 
 
 
-
-Identify Clients Objectives 
+## 2 Objective
+### 2.1 Identify clients objective
 step 1: Prepare a list of design objectives 
 | Sl.no | Objective |
 |-------|-----------|
@@ -31,9 +32,11 @@ step 1: Prepare a list of design objectives
 |  4  |  Machine should be user friendly |
 |   5 | Machine should be portable |
 
-PROBLEM DEFINITION: Design a semi-automatic sorting machine, which should be able to sort the balls based on its color and machine should be able to sort four colors. The machine should able user friendly. 
+### 2.2  Problem definition : Design a semi-automatic sorting machine, which should be able to sort the balls based on its color and machine should be able to sort four colors. The machine should able user friendly. 
 
-Identify Constraints : 
+## 3 Constraints
+### 3.1 Identify clients constraints 
+ 
 Step 1: Prepare a list of design constraints 
 | Sl.no | Constraints |
 |-------|-------------|
@@ -44,11 +47,12 @@ Step 1: Prepare a list of design constraints
 |  5 | Size of balls is 12mm |
 | 6  |It must sort four colors |
 
-PROBLEM DEFINITION FOR CONSTRAINTS : 
+### 3.2 Problem Definition for constraints
+ 
 The cost of machine should be Rs2000 . The machine weight should be less than 2Kg. The machine should be able to sort one ball at a time, the size of the ball be 12mm. Machine should have a container to hold all the balls. Machine should able to sort four colors into respective containers.
 
-
-Identify Functions : 
+## 4 Function 
+### 4.1 Identify clients Functions 
 Prepare a list of design functions : 
 | Sl.no | Functions |
 |------|-----------|
@@ -62,11 +66,11 @@ Prepare a list of design functions :
 |  8 |Indicates after after each ball sorted |
 
 
+### 4.2 Problem definition for function
 
-PROBLEM DEFINITION FOR FUNCTION : 
 The sensor used in machines are able to sense  the beads. Machine should beep after completion of the process. Then balls should move to the sorter, slide and then balls should move to its respective container.
 
-PROBLEM DEFINITION:
+### PROBLEM DEFINITION
 
 Design a semi automatic sorting machine, which should be able to sort the balls based on its color and machine should be able to sort four colors .The machine should be user friendly. The cost of machine should be Rs 2000.The machine weight should be less than 2kg .The machine should be able to sort one ball at a time, the size of the ball be 12mm. Machine should have a container to hold all the balls. Machine should able to sort 4 colors respective containers. The sensor used in machine are able to sense the balls. Machine should beep after completion of the process. Then balls should move to the sorter , slide and then balls should move to it's respective container.
 
