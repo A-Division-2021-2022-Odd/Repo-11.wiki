@@ -15,7 +15,7 @@
 ## Activity 2 Function Tree
 
 
-
+![](https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/Function%20tree%201.png)
 
 
 
