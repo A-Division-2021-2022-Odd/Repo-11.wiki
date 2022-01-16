@@ -1,4 +1,4 @@
-## 1 Assign weights to the objectives
+## Task 1 Assign weights to the objectives
 
 |Objectives |  weights|
 |-----------|----------|
