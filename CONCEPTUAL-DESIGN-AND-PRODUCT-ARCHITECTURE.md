@@ -12,7 +12,7 @@
 |   7   | Slide the beads                   |                                |
 |   8   | Indicate after each bead sorted   |                                 |
 
-
+## Activity 2 Function Tree
 
 
 
