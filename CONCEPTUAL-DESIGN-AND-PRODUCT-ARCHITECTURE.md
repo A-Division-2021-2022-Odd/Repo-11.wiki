@@ -1,4 +1,5 @@
- 
+ ## Activity 1
+
 |Activity 1  |                              |                     |
 |------------|------------------------------|---------------------|
 |Team 11 |Functions from user perspective   |Functions from designer#  |
@@ -21,8 +22,8 @@
 
 
 
- # 
- Activity - 3 : Morphological Chart				
+  
+##  Activity - 3 : Morphological Chart				
 	
 |Serial no|  Sub functions | Means 1 |  Means 2 | Means 3 | Means 4|
 |--------|----------------|--------|--------|---------|-------|				
