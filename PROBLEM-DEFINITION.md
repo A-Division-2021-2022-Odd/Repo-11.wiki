@@ -21,7 +21,7 @@
 
 
 
-## 2 Objective
+## 2 Objective:
 ### 2.1 Identify clients objective
 step 1: Prepare a list of design objectives 
 | Sl.no | Objective |
@@ -32,9 +32,9 @@ step 1: Prepare a list of design objectives
 |  4  |  Machine should be user friendly |
 |   5 | Machine should be portable |
 
-### 2.2  Problem definition : Design a semi-automatic sorting machine, which should be able to sort the balls based on its color and machine should be able to sort four colors. The machine should able user friendly. 
+### 2.2  Problem definition For Objective : Design a semi-automatic sorting machine, which should be able to sort the balls based on its color and machine should be able to sort four colors. The machine should able user friendly. 
 
-## 3 Constraints
+## 3 Constraints:
 ### 3.1 Identify clients constraints 
  
 Step 1: Prepare a list of design constraints 
@@ -51,7 +51,7 @@ Step 1: Prepare a list of design constraints
  
 The cost of machine should be Rs2000 . The machine weight should be less than 2Kg. The machine should be able to sort one ball at a time, the size of the ball be 12mm. Machine should have a container to hold all the balls. Machine should able to sort four colors into respective containers.
 
-## 4 Function 
+## 4 Function :
 ### 4.1 Identify clients Functions 
 Prepare a list of design functions : 
 | Sl.no | Functions |
@@ -70,7 +70,7 @@ Prepare a list of design functions :
 
 The sensor used in machines are able to sense  the beads. Machine should beep after completion of the process. Then balls should move to the sorter, slide and then balls should move to its respective container.
 
-### PROBLEM DEFINITION
+### 5 PROBLEM DEFINITION;
 
 Design a semi automatic sorting machine, which should be able to sort the balls based on its color and machine should be able to sort four colors .The machine should be user friendly. The cost of machine should be Rs 2000.The machine weight should be less than 2kg .The machine should be able to sort one ball at a time, the size of the ball be 12mm. Machine should have a container to hold all the balls. Machine should able to sort 4 colors respective containers. The sensor used in machine are able to sense the balls. Machine should beep after completion of the process. Then balls should move to the sorter , slide and then balls should move to it's respective container.
 
