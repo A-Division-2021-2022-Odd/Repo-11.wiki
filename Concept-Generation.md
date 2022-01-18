@@ -44,6 +44,5 @@
 
 
 
-
-# Concept genaration
 ## concept 4.1
+![](https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/concept%201.1.png?raw=true)
