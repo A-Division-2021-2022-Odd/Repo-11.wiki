@@ -1,4 +1,4 @@
- ## Function list
+ ## 1 Function list
 
 |Activity 1  |                              |                     |
 |------------|------------------------------|---------------------|
@@ -12,7 +12,7 @@
 |   7   | Slide the beads                   |                                |
 |   8   | Indicate after each bead sorted   |                                 |
 
-## Function Tree
+## 2 Function Tree
 
 
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/Function%20tree%201.png)
@@ -23,7 +23,7 @@
 
 
   
-##   Morphological Chart				
+## 3  Morphological Chart				
 	
 |Serial no|  Sub functions | Means 1 |  Means 2 | Means 3 | Means 4|
 |--------|----------------|--------|--------|---------|-------|				
@@ -53,3 +53,6 @@
 
 ###  4.3
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/Concept%204.3.png?raw=true)
+
+### 4.4
+![](https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/Concept%204.4.png?raw=true)
