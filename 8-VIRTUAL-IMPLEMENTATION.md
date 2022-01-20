@@ -22,16 +22,27 @@
 1.motor sizing 
               model weight ;2.5kg;g=9.8;mue=0.4
 F=Mg*mue
+
 F=2.5*9.8*0.4
+
 F=9.8
+
 1kg=9.8N
+
 X=9.8\9.8==1kg/cm=100RPM
 
 2.Battery sizing
+
                X\2*mue=2hrs
+
 X=0.4*2*2;x=1.6Ah.
+
 Stall torque 1kg/cm@3.0-7.2v
+
 Operating voltage 3.0-7.2v
+
 Stall current=650mA
+
 Number of motors used=2
+
 Number of battery used =1
