@@ -49,7 +49,7 @@ THE BEST CONCEPT SELECTED IS DESIGN 4
 FINALISED COCNCEPT IS CONCEPT 4:
 
 
-[]!(https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/a65937313b9999b14a8b8831f30f1ed6ed419354/concept%204.jpg)
+![]{{https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/concept%204.jpg|concept 4}}
 
 
 ## SUBSYSTEMS LIST
