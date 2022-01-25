@@ -24,15 +24,15 @@
 THE BEST CONCEPT SELECTED IS DESIGN 4
 
 ## JUSTIFICATION OF SCORES
-|sl.no|Design name| objectives|score given|justification|
+|sl.no| Design name| objectives |score given |justification|
 |1|design 1|safety|8|it is safety to use|`
 |||ease of use|-9|it is tough to use|
 |||portability|-8|it is not portable|
 |||use of standard parts|-8|cannot use|
 |2|design 2|safety|datum|.........|
-|||ease of use|datum|.........|
-|||portability|datum|.........|
-|||use of standard parts|datum|........|
+|||ease of use| datum|.........|
+|||portability |datum|.........|
+|||use of standard parts |datum|........|
 |3|design 3|safety|8|it is to safety to use|
 |||ease of use|-18|it is tough to use|
 |||portability|-16|it is  not portable|
@@ -57,7 +57,7 @@ FINALISED COCNCEPT IS CONCEPT 4:
 
 SUBSYSTEM INTERACTION
 
-INTERACTION DETAILS
+INTERACTION DETAILS 
 
 |BALLS HANDLING UNIT|SORTING UNIT |INDICATION UNIT|
 |SPATIAL   |    NO        |  NO       |
