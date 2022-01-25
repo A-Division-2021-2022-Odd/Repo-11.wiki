@@ -23,7 +23,7 @@
 
 THE BEST CONCEPT SELECTED IS DESIGN 4
 
-## JUSTIFICATION 
+## JUSTIFICATION OF SCORES
 |sl.no|Design name| objectives|score given|justification|
 |1|design 1|safety|8|it is safety to use|`
 |||ease of use|-9|it is tough to use|
