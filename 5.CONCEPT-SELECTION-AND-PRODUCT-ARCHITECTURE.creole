@@ -1,4 +1,4 @@
-#1 ASSIGN WEIGHTAGE FOR STATED OBJECTS
+5.1 ASSIGN WEIGHTAGE FOR STATED OBJECTS
 
 |Objectives |  weights|
 |safety |  8   |
@@ -9,7 +9,7 @@
 
 
 
-#2 PUGH CHART  
+5.2 PUGH CHART  
 
 
 |Design objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
@@ -27,7 +27,7 @@
 THE BEST CONCEPT SELECTED IS DESIGN 4
 
  
-#3JUSTIFICATION OF SCORES
+5.3JUSTIFICATION OF SCORES
 
 |sl.no| Design name| objectives |score given |justification|
 |1|design 1|safety|8|it is safety to use|`
@@ -48,13 +48,13 @@ THE BEST CONCEPT SELECTED IS DESIGN 4
 || |use of standard parts|14|high power consuming products are not used|
 || |cost|9|it is budget friendly|
 
-#4FINALISED COCNCEPT IS CONCEPT 4:
+5.4FINALISED COCNCEPT IS CONCEPT 4:
 
 
 {{https://github.com/A-Division-2021-2022-Odd/Repo-11/blob/main/concept%204.jpg|concept 4}}
 
 
-#5 SUBSYSTEMS LIST
+5.5 SUBSYSTEMS LIST
 
 
  | BALLS HANDLING UNIT|
@@ -63,7 +63,7 @@ THE BEST CONCEPT SELECTED IS DESIGN 4
 
 SUBSYSTEM INTERACTION
 
-#INTERACTION DETAILS 
+5.6INTERACTION DETAILS 
 
 |BALLS HANDLING UNIT|SORTING UNIT |INDICATION UNIT|
 |SPATIAL   |    NO        |  NO       |
