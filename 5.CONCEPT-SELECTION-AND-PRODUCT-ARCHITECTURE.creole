@@ -1,4 +1,4 @@
-## ASSIGN WEIGHTAGE FOR STATED OBJECTS
+ ASSIGN WEIGHTAGE FOR STATED OBJECTS
 
 |Objectives |  weights|
 |safety |  8   |
@@ -9,7 +9,7 @@
 
 
 
-## PUGH CHART  
+ PUGH CHART  
 
 |Design objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |Safety |  8     |  +     |   Datum  |   +    |   +   |
@@ -23,7 +23,7 @@
 
 THE BEST CONCEPT SELECTED IS DESIGN 4
 
-## JUSTIFICATION OF SCORES
+ JUSTIFICATION OF SCORES
 |sl.no| Design name| objectives |score given |justification|
 |1|design 1|safety|8|it is safety to use|`
 |||ease of use|-9|it is tough to use|
